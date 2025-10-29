@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Saat tombol ditekan -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#D32F2F"/> <!-- merah lebih gelap -->
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+
+    <!-- Saat tombol normal -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#F44336"/> <!-- merah -->
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+
+</selector>
