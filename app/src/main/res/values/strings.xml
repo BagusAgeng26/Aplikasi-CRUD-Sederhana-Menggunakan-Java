@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">AplikasiCRUD</string>
+    <string name="hint_id">ID Buku (untuk update/hapus)</string>
+    <string name="hint_title">Judul Buku</string>
+    <string name="hint_isbn">ISBN</string>
+    <string name="hint_publisher">Penerbit</string>
+    <string name="btn_save">SIMPAN BUKU</string>
+    <string name="btn_update">UPDATE BUKU</string>
+    <string name="btn_delete">HAPUS BUKU</string>
+    <string name="btn_show">LIHAT SEMUA BUKU</string>
+    <string name="text_result_default">Data tampil di sini</string>
+    <string name="msg_saved">Data berhasil disimpan</string>
+    <string name="msg_updated">Data berhasil diupdate</string>
+    <string name="msg_deleted">Data berhasil dihapus</string>
+</resources>
